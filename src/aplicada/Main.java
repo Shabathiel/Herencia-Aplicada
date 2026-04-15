@@ -2,7 +2,7 @@ package aplicada;
 
 public class Main {
 	public static void main(String[] args) {
-		ejercicio1();
+		ejercicio2();
 	}
 	
 	static void ejercicio1() {
@@ -11,5 +11,15 @@ public class Main {
 		
 		d1.mostrar();
 		e1.mostrar();
+	}
+	
+	static void ejercicio2() {
+		CuentaCorriente c1 = new CuentaCorriente("Jose",200,-100);
+		
+		c1.retirar(250);
+		
+		c1.retirar(150);
+		
+		c1.retirar(100);
 	}
 }
