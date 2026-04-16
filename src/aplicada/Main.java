@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public class Main {
 	public static void main(String[] args) {
-		ejercicio9();
+		ejercicio10();
 	}
 	
 	static void ejercicio1() {
@@ -75,5 +75,16 @@ public class Main {
 		
 		l1.mostrarInfo();
 		l2.mostrarInfo();
+	}
+	
+	static void ejercicio10() {
+		Cliente cliente = new Cliente("Jose","2847");
+		
+		FacturaContado fc = new FacturaContado(cliente.getNit(),2500,8.5);
+		System.out.println("Total con descuento: " + fc.calcularTotal());
+		
+		FacturaCredito fr = new FacturaCredito(cliente.getNit(),2500.0,10);
+		System.out.print("Total con credito (10 cuotas): ");
+		System.out.println(String.format("%.2f",fr.calcularTotal()));
 	}
 }
