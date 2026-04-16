@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public class Main {
 	public static void main(String[] args) {
-		ejercicio8();
+		ejercicio9();
 	}
 	
 	static void ejercicio1() {
@@ -67,5 +67,13 @@ public class Main {
 		
 		System.out.println(r1.area());
 		System.out.println(t1.area());
+	}
+	
+	static void ejercicio9() {
+		Libro l1 = new Libro("La llamada de Cthulhu", "H.P. Lovecraft");
+		LibroDigital l2 = new LibroDigital("Metamorfosis","Franz Kafka",2.0);
+		
+		l1.mostrarInfo();
+		l2.mostrarInfo();
 	}
 }
