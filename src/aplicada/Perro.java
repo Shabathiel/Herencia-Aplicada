@@ -1,7 +1,5 @@
 package aplicada;
 
-import herencia.Animal;
-
 public class Perro extends Animal{
 	private String Raza;
 

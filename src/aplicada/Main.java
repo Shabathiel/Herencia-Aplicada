@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public class Main {
 	public static void main(String[] args) {
-		ejercicio6();
+		ejercicio7();
 	}
 	
 	static void ejercicio1() {
@@ -53,5 +53,11 @@ public class Main {
 		Perro a1 = new Perro("Algodon","Pastor aleman");
 		
 		a1.hacerSonido();
+	}
+	
+	static void ejercicio7() {
+		Moto m1 = new Moto("Yahoda", 180, 250);
+		
+		m1.mostrarInfo();
 	}
 }
