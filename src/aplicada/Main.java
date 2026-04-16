@@ -1,8 +1,10 @@
 package aplicada;
 
+import java.time.LocalDate;
+
 public class Main {
 	public static void main(String[] args) {
-		ejercicio2();
+		ejercicio3();
 	}
 	
 	static void ejercicio1() {
@@ -21,5 +23,19 @@ public class Main {
 		c1.retirar(150);
 		
 		c1.retirar(100);
+	}
+	
+	static void ejercicio3() {
+		LocalDate first = LocalDate.parse("2026-05-25");
+		LocalDate second = LocalDate.parse("2026-04-13");
+		
+		ProductoPerecedero p1 = new ProductoPerecedero("005","Manzana",500,20,first);
+		ProductoPerecedero p2 = new ProductoPerecedero("006","Queso",1500,100,second);
+		
+		if (p1.estaVencido()) System.out.println("El producto está vencido");
+		else System.out.println("El producto no está vencido");
+		
+		if (p2.estaVencido()) System.out.println("El producto está vencido");
+		else System.out.println("El producto no está vencido");
 	}
 }
