@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public class Main {
 	public static void main(String[] args) {
-		ejercicio5();
+		ejercicio6();
 	}
 	
 	static void ejercicio1() {
@@ -47,5 +47,11 @@ public class Main {
 		Gerente g1 = new Gerente("Jose",15000,800);
 		
 		System.out.println("Salario del gerente: Q" + g1.calcularSalario());
+	}
+	
+	static void ejercicio6() {
+		Perro a1 = new Perro("Algodon","Pastor aleman");
+		
+		a1.hacerSonido();
 	}
 }
