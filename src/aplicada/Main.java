@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public class Main {
 	public static void main(String[] args) {
-		ejercicio7();
+		ejercicio8();
 	}
 	
 	static void ejercicio1() {
@@ -59,5 +59,13 @@ public class Main {
 		Moto m1 = new Moto("Yahoda", 180, 250);
 		
 		m1.mostrarInfo();
+	}
+	
+	static void ejercicio8() {
+		Rectangulo r1 = new Rectangulo("Rosa",20,10);
+		Triangulo t1 = new Triangulo("Azul",20,10);
+		
+		System.out.println(r1.area());
+		System.out.println(t1.area());
 	}
 }
