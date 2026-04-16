@@ -4,7 +4,7 @@ import java.time.LocalDate;
 
 public class Main {
 	public static void main(String[] args) {
-		ejercicio3();
+		ejercicio4();
 	}
 	
 	static void ejercicio1() {
@@ -37,5 +37,9 @@ public class Main {
 		
 		if (p2.estaVencido()) System.out.println("El producto está vencido");
 		else System.out.println("El producto no está vencido");
+	}
+	static void ejercicio4() {
+		Bus b1 = new Bus(30,"Ruta 1");
+		b1.descripcion();
 	}
 }
